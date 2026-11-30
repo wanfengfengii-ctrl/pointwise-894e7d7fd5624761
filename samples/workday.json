@@ -1,0 +1,19 @@
+{
+  "catalog": {
+    "version": "museum-workday-1",
+    "frames": [
+      {"id": "hall", "rows": 2, "columns": 3},
+      {"id": "study", "rows": 2, "columns": 3},
+      {"id": "strip", "rows": 1, "columns": 3}
+    ],
+    "specimens": [
+      {"id": "S", "name": "银杏叶"},
+      {"id": "K", "name": "苔藓"},
+      {"id": "M", "name": "石英"}
+    ]
+  },
+  "drafts": {
+    "base": {"frame_id": "hall", "layer": "base", "cells": "1,1,specimen,S\n1,2,specimen,S\n1,3,specimen,S\n2,2,specimen,M"},
+    "overlay": {"frame_id": "hall", "layer": "overlay", "cells": "1,1,transparent\n1,2,opaque\n1,3,specimen,K"}
+  }
+}

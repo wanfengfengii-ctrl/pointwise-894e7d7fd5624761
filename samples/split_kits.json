@@ -1,0 +1,8 @@
+{
+  "drafts": {
+    "base": {"frame_id": "hall", "layer": "base", "cells": "1,1,specimen,S\n1,2,specimen,M\n1,3,specimen,S\n2,2,specimen,M"},
+    "A": {"frame_id": "hall", "layer": "overlay", "cells": "1,1,transparent\n1,2,opaque\n1,3,specimen,K"},
+    "B": {"frame_id": "hall", "layer": "overlay", "cells": "1,1,opaque\n1,2,transparent\n1,3,specimen,K"}
+  },
+  "alternate_base": {"frame_id": "hall", "layer": "base", "cells": "1,1,specimen,S\n1,2,specimen,M\n2,2,specimen,M"}
+}

@@ -1,0 +1,3 @@
+{
+  "overlay": {"frame_id": "hall", "layer": "overlay", "cells": "1,1,specimen,M\n1,2,transparent\n1,3,specimen,K"}
+}
